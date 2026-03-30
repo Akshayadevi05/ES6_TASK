@@ -1,0 +1,64 @@
+
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>ES6 Arrow Function Demo</title> 
+  <style> 
+    body { 
+      font-family: Arial, sans-serif; 
+      background-color: #f4f4f4; 
+      padding: 20px; 
+    } 
+    h1 { 
+      color: #333; 
+    } 
+    pre { 
+      background: #fff; 
+      padding: 15px; 
+      border: 1px solid #ccc; 
+    } 
+  </style> 
+</head> 
+<body> 
+ 
+  <h1>ES6 Arrow Function Examples</h1> 
+ 
+   
+  <h2>Code Summary:</h2> 
+ <script> 
+   
+    function addTraditional(a, b) { 
+      return a + b; 
+    } 
+    console.log("Traditional Function: 5 + 3 =", addTraditional(5, 3)); 
+ 
+    
+    const addArrow = (a, b) => a + b; 
+    console.log("Arrow Function: 5 + 3 =", addArrow(5, 3)); 
+ 
+    // Arrow Function with single parameter (no parentheses needed) 
+    const square = x => x * x; 
+    console.log("Arrow Function Square of 4:", square(4)); 
+ 
+    // Arrow Function with no parameters 
+    const greet = () => "Hello, World!"; 
+    console.log("Arrow Function Greet:", greet()); 
+ 
+    // Arrow Function with multiple statements (use curly braces and return) 
+      const multiplyAndLog = (x, y) => { 
+      console.log("Multiplying", x, "and", y); 
+      return x * y; 
+    }; 
+    console.log("Result of multiplyAndLog(3, 4):", multiplyAndLog(3, 
+4)); 
+ 
+    // Arrow Function inside array.map() 
+    const numbers = [1, 2, 3, 4]; 
+    const doubled = numbers.map(num => num * 2); 
+    console.log("Array.map() with Arrow Function:", doubled); 
+  </script> 
+ 
+</body> 
+</html> 
+ 

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ES6 Basics Example</title>
+  <style>
+    body { font-family: Verdana, sans-serif; padding: 20px; }
+    pre { background: #eef; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <h2>ES6 Basics: let, const, template literals, default parameters</h2>
+  <pre id="result"></pre>
+
+  <script>
+
+    // 1. let and const
+
+    let product = "Laptop";     // can be changed
+    const brand = "Dell";       // cannot be changed
+
+    product = "Smartphone";     // allowed
+    // brand = "HP"; // will cause error
+
+    // 2. Template Literals
+    const description = `Product: ${product}, Brand: ${brand}`;
+    
+    // 3. Default Parameters
+
+    function calculatePrice(price = 500, tax = 50) {
+      return price + tax;
+    }
+
+    const total1 = calculatePrice(1000, 100);
+    const total2 = calculatePrice(); // uses default values
+
+    // Display Output
+
+    const result = document.getElementById("result");
+
+    result.textContent =
+      `Product Name: ${product}\n` +
+      `Brand: ${brand}\n` +
+      `Description: ${description}\n\n` +
+      `Total Price 1: ${total1}\n` +
+      `Total Price 2 (Default): ${total2}`;
+
+  </script>
+
+</body>
+</html>

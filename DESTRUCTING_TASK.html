@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+<body>
+   <h2 style="color: green;">ES6 Features: Destructuring, Spread</h2>
+
+<script>
+
+// Object Destructuring
+/*
+   Extract properties from an object using {}
+*/
+const student = {
+    fullName: "Rahul Sharma",
+    grade: "A",
+    city: "Mumbai"
+};
+
+// Destructuring
+const { fullName, grade } = student;
+
+console.log(`Student: ${fullName}, Grade: ${grade}`);
+
+
+// Array Destructuring
+/*
+   Extract values from an array using []
+*/
+const colors = ["Red", "Green", "Blue"];
+
+// Destructuring
+const [primary, secondary] = colors;
+
+console.log(`Primary Color: ${primary}, Secondary Color: ${secondary}`);
+
+
+//  Spread Operator
+/*
+   Copy or merge arrays using ...
+*/
+const numbers1 = [1, 2, 3];
+const numbers2 = [...numbers1]; // copy array
+
+numbers2.push(4);
+
+console.log("Original Array:", numbers1);
+console.log("Copied Array:", numbers2);
+
+</script>
+</body>
+</html>
